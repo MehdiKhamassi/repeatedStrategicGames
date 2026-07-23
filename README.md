@@ -4,6 +4,8 @@ This is the source code to simulate different RL, Fictitious or Influence models
 
 The code goes with the following article submission: Griessinger, Coricelli, Khamassi (2026). Belief over Reward in Human and AI Competition. An older version of the submitted paper can be found here: https://doi.org/10.1101/346155
 
+File ModelSimulationResults2026.pdf shows a series of figures illustrating the main model simulation results in different conditions (Model X vs. Model Y; Model X vs. Mixed Strategy Nash Equilibrium (including against Nash); Self-play, i.e., Model X vs. Model X).
+
 ## Questions?
 
 Contact Mehdi Khamassi (firstname (dot) lastname (at) sorbonne-universite (dot) fr)
